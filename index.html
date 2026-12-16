@@ -1,0 +1,84 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Haven Hotel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero" id="home">
+        <nav class="navbar">
+            <h2>Grand Haven Hotel</h2>
+            <a href="#rooms">Rooms</a>
+        </nav>
+
+        <div class="hero-content">
+            <h1>Welcome to Grand Haven Hotel</h1>
+            <p>Experience comfort and convenience during your stay.</p>
+            <a href="#rooms" class="hero-button">Explore Rooms</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="rooms-section" id="rooms">
+            <h2>Our Available Rooms</h2>
+            <div id="roomList" class="room-container">
+                <p>Loading rooms...</p>
+            </div>
+        </section>
+
+        <section class="reservation-section" id="reservation">
+            <h2>Make a Reservation</h2>
+
+            <form id="reservationForm">
+                <input type="text" id="fullName"
+                    placeholder="Full Name" required>
+
+                <input type="tel" id="contactNumber"
+                    placeholder="Contact Number" required>
+
+                <input type="email" id="email"
+                    placeholder="Email Address" required>
+
+                <label for="roomSelect">Select Room</label>
+                <select id="roomSelect" required>
+                    <option value="">Choose a room</option>
+                </select>
+
+                <label for="checkin">Check-in Date</label>
+                <input type="date" id="checkin" required>
+
+                <label for="checkout">Check-out Date</label>
+                <input type="date" id="checkout" required>
+
+                <input type="number" id="guests"
+                    placeholder="Number of Guests" min="1" value="1" required>
+
+                <textarea id="requests"
+                    placeholder="Special Requests (Optional)"></textarea>
+
+                <div class="total-box">
+                    <h3>Total Amount</h3>
+                    <p id="totalAmount">₱0.00</p>
+                </div>
+
+                <button type="submit" id="submitBtn">
+                    Submit Reservation
+                </button>
+
+                <p id="message"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Grand Haven Hotel. All Rights Reserved.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
