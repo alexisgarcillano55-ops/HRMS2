@@ -222,10 +222,15 @@ function renderDashboard() {
 // ==========================================
 
 // ADD AND UPDATE ROOM
+const amenities = Array.from(
+    document.querySelectorAll('input[name="amenities"]:checked')
+).map(input => input.value);
+
 
 const roomForm = document.getElementById("roomForm");
 
 roomForm.addEventListener("submit", function(event) {
+    
 
     event.preventDefault();
 
